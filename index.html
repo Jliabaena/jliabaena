@@ -285,6 +285,31 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
   .pile-hint{text-align:center}
   .row2{grid-template-columns:96px 1fr}
   .flower{display:none}
+  /* leitura no celular */
+  .wrap{gap:56px;grid-template-columns:minmax(0,1fr)}
+  nav{gap:10px}
+  nav .links{flex-wrap:nowrap;overflow-x:auto;gap:18px;width:100%;padding-bottom:4px;scrollbar-width:none}
+  nav .links::-webkit-scrollbar{display:none}
+  nav a{font-size:.7rem;white-space:nowrap}
+  .ficha{padding:18px 16px 20px}
+  .ficha .top{padding-right:34px}
+  .ficha .top h1{font-size:1rem;letter-spacing:.12em}
+  .ficha .hand{font-size:1.2em}
+  .name{font-size:3.2rem;margin-top:22px}
+  .tagline{font-size:1.1rem}
+  .polaroid{width:min(100%,240px);padding:10px 10px 40px}
+  .story .pol{max-width:220px}
+  .sec-head .type{font-size:.68rem;letter-spacing:.1em}
+  .letter,.notebook{background-image:linear-gradient(90deg,transparent 26px,#E3A3AE 26px 28px,transparent 28px)}
+  .letter p{font-size:1.02rem;line-height:1.7}
+  .letter p+p{margin-top:16px}
+  .entry{padding-block:12px}
+  .entry+.entry{border-top:1px dashed var(--rule)}
+  .entry time,.entry h3,.entry .r{line-height:1.35}
+  .entry p{line-height:1.65;margin-top:6px}
+  .pfolder{min-height:150px}
+  .addr{font-size:.88rem}
+  .addr div{flex-direction:column;gap:2px}
 }
 @media (prefers-reduced-motion:no-preference){
   .polaroid{transition:transform .3s ease}
@@ -354,7 +379,7 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
       <div class="letter sheet">
         <div class="tape" style="top:-12px;left:30px;transform:rotate(-5deg)"></div>
         <p>Oi, eu sou a Júlia :)</p>
-        <p>Essa aí do lado sou eu, bem pequena e já sorrindo para câmera. Desde cedo eu gostava de conversar, perguntar e contar tudo o que via.</p>
+        <p>Essa aí do lado sou eu, bem pequena e já sorrindo para a câmera. Desde cedo eu gostava de conversar, perguntar e contar tudo o que via.</p>
         <p>Muito disso vem das mulheres fortes que me criaram. Com elas aprendi a ter voz, a ir atrás do que eu quero e a perceber que o jeito como a gente se comunica muda a forma como as pessoas nos enxergam.</p>
         <p>Mesmo assim, demorei um pouco para entender o que fazer com isso. Quando encontrei Relações Públicas, tudo fez sentido: a vontade de conversar ganhou estratégia, e a curiosidade virou criatividade.</p>
         <p>E essa curiosidade não desliga. Sou daquelas que param para olhar um post, um vídeo ou uma campanha e já ficam pensando em como fariam diferente.</p>
