@@ -177,6 +177,9 @@ nav .mono{font-family:var(--script);font-size:2rem;line-height:1}
 .pile figure:nth-last-child(n+6){transform:translate(8px,12px) rotate(-3deg)}
 .pile:hover figure:nth-last-child(1){transform:translate(10px,-2px) rotate(0deg)}
 .pile-hint{text-align:right;color:var(--pencil);font-size:.7rem}
+.pile-link{justify-self:center;color:var(--wine);font-size:.72rem;text-decoration:none;border:1.5px solid var(--wine);border-radius:3px;padding:7px 14px;background:rgba(255,254,250,.55);transition:background .2s ease,color .2s ease}
+.pile-link:hover{background:var(--wine);color:var(--paper)}
+.pile-link[hidden]{display:none}
 .pile.post{width:230px;height:310px;margin-top:8px}
 .pile.post figure{width:210px;padding:6px 6px 22px}
 .pile.post img{aspect-ratio:4/5}
@@ -213,7 +216,7 @@ nav .mono{font-family:var(--script);font-size:2rem;line-height:1}
 /* trajetória */
 .notebook{background:var(--card);padding:30px 28px 30px 64px;
   background-image:linear-gradient(90deg,transparent 46px,#E3A3AE 46px 48px,transparent 48px),repeating-linear-gradient(transparent 0 33px,#cfd6e6 33px 34px)}
-.entry{display:grid;grid-template-columns:150px 1fr;gap:20px;padding-block:10px 18px}
+.entry{display:grid;grid-template-columns:225px 1fr;gap:20px;padding-block:10px 18px}
 .entry time{font-family:var(--hand);font-size:1.35rem;color:var(--blue-ink);line-height:34px}
 .entry h3{font-family:var(--serif);font-size:1.3rem;line-height:34px}
 .entry .r{font-style:italic;color:var(--wine);line-height:34px}
@@ -361,9 +364,9 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
           <div class="clip" style="top:-22px;right:30px"></div>
           <div class="top"><h1>Ficha de apresentação</h1></div>
           <div class="row"><span class="k">Nome</span><span class="hand">Júlia Baena</span></div>
-          <div class="row"><span class="k">Formação</span><span class="hand">Relações Públicas · Anhembi Morumbi</span></div>
+          <div class="row"><span class="k">Formação</span><span class="hand">Relações Públicas | Universidade Anhembi Morumbi</span></div>
           <div class="row"><span class="k">Gosto de</span><span class="hand">comunicação, criatividade e estratégia</span></div>
-          <div class="row2"><div><span class="k">De</span><span class="hand">ABC Paulista</span></div><div><span class="k">Aberta a</span><span class="hand">novas oportunidades em comunicação</span></div></div>
+          <div class="row2"><div><span class="k">Do</span><span class="hand">ABC Paulista</span></div><div><span class="k">Aberta a</span><span class="hand">novas oportunidades em comunicação</span></div></div>
         </div>
         <p class="name">Júlia Baena</p>
         <p class="tagline">Do planejamento ao conteúdo, com estratégia e criatividade.</p>
@@ -386,11 +389,11 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
       <div class="letter sheet">
         <div class="tape" style="top:-12px;left:30px;transform:rotate(-5deg)"></div>
         <p>Oi, eu sou a Júlia :)</p>
-        <p>Essa aí do lado sou eu, bem pequena e já sorrindo para a câmera. Desde cedo eu gostava de conversar, perguntar e contar tudo o que via.</p>
-        <p>Muito disso vem das mulheres fortes que me criaram. Com elas aprendi a ter voz, a ir atrás do que eu quero e a perceber que o jeito como a gente se comunica muda a forma como as pessoas nos enxergam.</p>
-        <p>Mesmo assim, demorei um pouco para entender o que fazer com isso. Quando encontrei Relações Públicas, tudo fez sentido: a vontade de conversar ganhou estratégia, e a curiosidade virou criatividade.</p>
+        <p>Essa aí do lado sou eu, bem pequena e já sorrindo para a câmera. Desde cedo, eu gostava de conversar, perguntar e contar tudo o que via.</p>
+        <p>Muito disso vem das mulheres fortes que me criaram. Com elas, aprendi a ter voz, a ir atrás do que quero e a perceber que o jeito como a gente se comunica muda a forma como as pessoas nos enxergam.</p>
+        <p>Mesmo assim, demorei um pouco para entender o que fazer com isso. Quando encontrei Relações Públicas, tudo fez sentido: a vontade de conversar ganhou estratégia e a curiosidade virou criatividade.</p>
         <p>E essa curiosidade não desliga. Sou daquelas que param para olhar um post, um vídeo ou uma campanha e já ficam pensando em como fariam diferente.</p>
-        <p>Hoje é isso que eu levo para cada projeto: a vontade de me comunicar e um olhar curioso. Tenho orgulho do caminho que fiz e sei que isso é só o começo.</p>
+        <p>Hoje, é isso que levo para cada projeto: a vontade de me comunicar e um olhar curioso. Tenho orgulho do caminho que percorri e sei que isso é só o começo.</p>
       </div>
     </div>
   </section>
@@ -402,7 +405,8 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
       <p>Um pouco do meu dia a dia.</p>
     </div>
     <div class="index sheet">
-      <p class="faco-text">Antes de qualquer post, penso no que vale a pena dizer, para quem e em que momento. Escrevo roteiros e legendas pensando no jeito de cada rede, faço a captação e a edição dos vídeos e, em eventos, conto nas redes tudo enquanto acontece. Depois que vai ao ar, olho os números para entender o que funcionou e levar isso para o próximo.</p>
+      <p class="faco-text">Antes de qualquer post, penso no que vale a pena dizer, para quem e em que momento. Escrevo roteiros e legendas pensando no jeito de cada rede, faço a captação e a edição dos vídeos e, durante os eventos, compartilho nas redes o que acontece em tempo real.</p>
+      <p class="faco-text" style="margin-top:12px">Depois que o conteúdo vai ao ar, analiso os números para entender o que funcionou e aplicar esses aprendizados nas próximas produções.</p>
     </div>
   </section>
 
@@ -417,17 +421,16 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
         <span class="tab">Vídeos</span>
         <h3>Vídeos para as redes</h3>
         <button class="pile post vid" type="button" aria-label="Passar os vídeos">
-          <figure><img loading="lazy" decoding="async" src="projetos/vb-idade.jpg" alt="Capa de vídeo: Não existe idade para deixar o cigarro"></figure>
-          <figure><img loading="lazy" decoding="async" src="projetos/vb-vape.jpg" alt="Capa de vídeo: Vape é realmente mais seguro que o cigarro?"></figure>
-          <figure><img loading="lazy" decoding="async" src="projetos/vb-fruta.jpg" alt="Capa de vídeo: Fruta mofada, pode cortar a parte ruim e consumir o resto?"></figure>
-          <figure><img loading="lazy" decoding="async" src="projetos/vb-telas.jpg" alt="Capa de vídeo: Excesso de telas x miopia"></figure>
-          <figure><img loading="lazy" decoding="async" src="projetos/vb-agua.jpg" alt="Capa de vídeo: O que substitui beber água?"></figure>
-          <figure><img loading="lazy" decoding="async" src="projetos/vb-pai.jpg" alt="Capa de vídeo: O amor de pai é..."></figure>
-          <figure><img loading="lazy" decoding="async" src="projetos/vb-xixi.jpg" alt="Capa de vídeo: O que o seu xixi diz sobre a sua saúde?"></figure>
-          <figure><img loading="lazy" decoding="async" src="projetos/vb-perigos.jpg" alt="Capa de vídeo: Os perigos da nova tendência que surgiu nas redes sociais"></figure>
-          <figure><img loading="lazy" decoding="async" src="projetos/vb-criancas.jpg" alt="Capa de vídeo: Dia das Crianças com Sindusfarma"></figure>
+          <figure data-href="https://www.instagram.com/reel/DcjvXGfAzhz/"><img loading="lazy" decoding="async" src="projetos/vb-idade.jpg" alt="Capa de vídeo: Não existe idade para deixar o cigarro"></figure>
+          <figure data-href="https://www.instagram.com/reel/DcmLKIagkzf/"><img loading="lazy" decoding="async" src="projetos/vb-vape.jpg" alt="Capa de vídeo: Vape é realmente mais seguro que o cigarro?"></figure>
+          <figure data-href="https://www.instagram.com/reel/Df2vTh8SmgG/"><img loading="lazy" decoding="async" src="projetos/vb-agua.jpg" alt="Capa de vídeo: O que substitui beber água?"></figure>
+          <figure data-href="https://www.instagram.com/reel/Db0Wdb-RBw9/"><img loading="lazy" decoding="async" src="projetos/vb-pai.jpg" alt="Capa de vídeo: O amor de pai é..."></figure>
+          <figure data-href="https://www.instagram.com/reel/DfAqqtcSTC-/"><img loading="lazy" decoding="async" src="projetos/vb-xixi.jpg" alt="Capa de vídeo: O que o seu xixi diz sobre a sua saúde?"></figure>
+          <figure data-href="https://www.instagram.com/reel/Dfk0sFOyY2T/"><img loading="lazy" decoding="async" src="projetos/vb-perigos.jpg" alt="Capa de vídeo: Os perigos da nova tendência que surgiu nas redes sociais"></figure>
+          <figure data-href="https://www.instagram.com/reel/DeZE4lsJF3I/"><img loading="lazy" decoding="async" src="projetos/vb-criancas.jpg" alt="Capa de vídeo: Dia das Crianças com Sindusfarma"></figure>
         </button>
-        <p class="pile-hint type" style="text-align:center">Clique para passar os vídeos</p>
+        <p class="pile-hint type" style="text-align:center">Clique para navegar entre os vídeos.</p>
+        <a class="pile-link type" target="_blank" rel="noopener">Ver no Instagram ↗</a>
       </article>
       <article class="folder">
         <span class="tab">Cobertura</span>
@@ -439,21 +442,20 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
           <figure><img loading="lazy" decoding="async" src="projetos/cobertura-2.jpg" alt="Story de uma palestrante apresentando os objetivos do evento"></figure>
           <figure><img loading="lazy" decoding="async" src="projetos/cobertura-1.jpg" alt="Story de abertura do evento, com o café de boas-vindas"></figure>
         </button>
-        <p class="pile-hint type" style="text-align:center">Clique para passar os stories</p>
+        <p class="pile-hint type" style="text-align:center">Clique para navegar entre os stories.</p>
       </article>
       <article class="folder pink">
         <span class="tab">Posts</span>
         <h3>Posts estáticos</h3>
         <button class="pile post" type="button" aria-label="Passar os posts">
-          <figure><img loading="lazy" decoding="async" src="projetos/cmed-6.jpg" alt="Lâmina Esclarecimentos e trocas, com fotos das perguntas do público"></figure>
-          <figure><img loading="lazy" decoding="async" src="projetos/post-jogos-3.jpg" alt="Post com uma partida de vôlei"></figure>
-          <figure><img loading="lazy" decoding="async" src="projetos/cmed-4.jpg" alt="Lâmina Boas conversas, com participantes conversando no intervalo"></figure>
-          <figure><img loading="lazy" decoding="async" src="projetos/post-jogos-2.jpg" alt="Post com uma prova de natação"></figure>
-          <figure><img loading="lazy" decoding="async" src="projetos/cmed-7.jpg" alt="Lâmina com a foto oficial de um encontro"></figure>
-          <figure><img loading="lazy" decoding="async" src="projetos/post-jogos-1.jpg" alt="Post com uma partida de basquete"></figure>
-          <figure><img loading="lazy" decoding="async" src="projetos/cmed-1.jpg" alt="Capa de carrossel com o público acompanhando uma apresentação"></figure>
+          <figure data-href="https://www.instagram.com/p/Dd9hJUOFlK2/"><img loading="lazy" decoding="async" src="projetos/post-colesterol.jpg" alt="Capa de carrossel: Colesterol bom ou ruim?"></figure>
+          <figure data-href="https://www.instagram.com/p/Dfkm8grmRHP/"><img loading="lazy" decoding="async" src="projetos/post-jogos-cotia.jpg" alt="Capa de carrossel com os resultados dos Jogos Sindusfarma, parte 1"></figure>
+          <figure data-href="https://www.instagram.com/p/DflCW_GGRRR/"><img loading="lazy" decoding="async" src="projetos/post-jogos-19.jpg" alt="Capa de carrossel com os resultados dos Jogos Sindusfarma, parte 2"></figure>
+          <figure data-href="https://www.instagram.com/p/DdUyAP3mbdq/"><img loading="lazy" decoding="async" src="projetos/post-cmed.jpg" alt="Capa de carrossel com o público acompanhando uma apresentação"></figure>
+          <figure data-href="https://www.instagram.com/p/Df72WL4mQBw/"><img loading="lazy" decoding="async" src="projetos/post-vora.jpg" alt="Capa de carrossel: Ampliar o olhar muda tudo"></figure>
         </button>
-        <p class="pile-hint type" style="text-align:center">Clique para passar os posts</p>
+        <p class="pile-hint type" style="text-align:center">Clique para navegar entre os posts.</p>
+        <a class="pile-link type" target="_blank" rel="noopener">Ver no Instagram ↗</a>
       </article>
     </div>
   </section>
@@ -462,7 +464,7 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
     <div class="sec-head">
       <span class="type">Universidade Anhembi Morumbi</span>
       <h2 class="script">Projetos acadêmicos</h2>
-      <p>Alguns trabalhos da faculdade que me deixam orgulhosa. Clique numa pasta para abrir.</p>
+      <p>Alguns trabalhos da faculdade que me deixam orgulhosa. Clique em uma pasta para conhecer cada projeto.</p>
     </div>
     <div class="pfolders">
       <button class="pfolder pink" type="button" data-open="p-heineken" id="btn-heineken">
@@ -485,7 +487,7 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
       </button>
       <button class="pfolder" type="button" data-open="p-rplab" id="btn-rplab">
         <span class="ptab">RP Lab</span>
-        <span class="seal">Agência experimental</span>
+        <span class="seal">Agência Experimental</span>
         <span class="ptitle">The Town e Anhembi Awards</span>
         <span class="pmore type">Abrir pasta →</span>
       </button>
@@ -494,15 +496,15 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
     <dialog class="pdialog" id="p-heineken" aria-labelledby="t-heineken">
       <div class="pd-inner">
         <button class="pd-close" type="button" aria-label="Fechar">×</button>
-        <span class="seal">Anhembi Awards · Melhor Produto de Comunicação Institucional</span>
-        <h3 id="t-heineken">Manual de Gestão de Crise · Heineken</h3>
+        <span class="seal">Anhembi Awards | Melhor Produto de Comunicação Institucional</span>
+        <h3 id="t-heineken">Heineken | Manual de Gestão de Crise</h3>
         <span class="cs type">O desafio</span>
-        <p>Preparar a Heineken Brasil para agir rápido, com clareza e transparência, se uma crise acontecer.</p>
+        <p>Preparar a Heineken Brasil para agir rapidamente, com clareza e transparência, caso uma crise aconteça.</p>
         <span class="cs type">O que fizemos</span>
-        <p>Criamos um manual de gerenciamento de crise. Começamos estudando crises que a marca já viveu e montamos um mapa de risco. A partir dele, criamos protocolos para cinco cenários, de contaminação de produto a questões de compliance.</p>
-        <p>Depois colocamos o manual à prova: simulamos uma crise com um influenciador, com linha do tempo das decisões, comunicado interno, post para as redes e nota à imprensa.</p>
+        <p>Criamos um manual de gerenciamento de crises. Começamos estudando crises que a marca já enfrentou e montamos um mapa de riscos. A partir dele, criamos protocolos para cinco cenários, desde a contaminação de produtos até questões de compliance.</p>
+        <p>Depois, colocamos o manual à prova: simulamos uma crise envolvendo um influenciador, com uma linha do tempo das decisões, um comunicado interno, um post para as redes sociais e uma nota à imprensa.</p>
         <span class="cs type">Resultado</span>
-        <p>Vencedor do Anhembi Awards, na categoria Melhor Produto de Comunicação Institucional.</p>
+        <p>Projeto vencedor do Anhembi Awards na categoria Melhor Produto de Comunicação Institucional.</p>
         <div class="pd-gallery doc">
           <a class="pd-img" href="projetos/heineken-capa.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="projetos/heineken-capa.jpg" alt="Capa do Manual de Gerenciamento de Crise da Heineken"></a>
           <a class="pd-img" href="projetos/heineken-mapa.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="projetos/heineken-mapa.jpg" alt="Página do mapa de risco, com probabilidade e impacto de cada risco"></a>
@@ -514,15 +516,15 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
     <dialog class="pdialog" id="p-loccitane" aria-labelledby="t-loccitane">
       <div class="pd-inner">
         <button class="pd-close" type="button" aria-label="Fechar">×</button>
-        <span class="seal">Honra ao Mérito · Universidade Anhembi Morumbi</span>
-        <h3 id="t-loccitane">Campanha Institucional · L'Occitane au Brésil</h3>
+        <span class="seal">Honra ao Mérito | Universidade Anhembi Morumbi</span>
+        <h3 id="t-loccitane">L'Occitane au Brésil | Campanha Institucional</h3>
         <span class="cs type">O desafio</span>
-        <p>A L'Occitane au Brésil ia mudar de nome para L'Occitane Brasil e precisava que o público entendesse e abraçasse essa mudança.</p>
+        <p>A L'Occitane au Brésil mudaria de nome para L'Occitane Brasil e precisava que o público entendesse e abraçasse essa mudança.</p>
         <span class="cs type">O que fizemos</span>
-        <p>Fizemos o planejamento estratégico de RP. Estudamos a marca a fundo, com diagnóstico institucional, análise do macroambiente, mapa de públicos e matriz SWOT.</p>
-        <p>Encontramos uma marca com muita força na brasilidade, na sustentabilidade e na conexão emocional. Por isso o plano virou duas campanhas: uma para conduzir a troca de nome e outra para aproximar a marca das pessoas.</p>
+        <p>Elaboramos o planejamento estratégico de Relações Públicas. Estudamos a marca a fundo, com diagnóstico institucional, análise do macroambiente, mapeamento de públicos e matriz SWOT.</p>
+        <p>Identificamos uma marca com grande força na brasilidade, na sustentabilidade e na conexão emocional. Por isso, o planejamento deu origem a duas campanhas: uma para conduzir a mudança de nome e outra para aproximar a marca das pessoas.</p>
         <span class="cs type">Resultado</span>
-        <p>Honra ao Mérito pela Universidade Anhembi Morumbi.</p>
+        <p>Projeto reconhecido com Honra ao Mérito pela Universidade Anhembi Morumbi.</p>
         <div class="pd-gallery wide">
           <a class="pd-img" href="projetos/loccitane-capa.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="projetos/loccitane-capa.jpg" alt="Capa da apresentação do planejamento estratégico para a L'Occitane au Brésil"></a>
           <a class="pd-img" href="projetos/loccitane-franco.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="projetos/loccitane-franco.jpg" alt="Lâmina Franco Brasilidade: a herança francesa e a energia brasileira da marca"></a>
@@ -537,12 +539,12 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
       <div class="pd-inner">
         <button class="pd-close" type="button" aria-label="Fechar">×</button>
         <span class="seal">Parceria com o YouTube</span>
-        <h3 id="t-you">YOU, o Super-Herói das Conexões Musicais</h3>
+        <h3 id="t-you">YouTube | YOU, o Super-Herói das Conexões Musicais</h3>
         <span class="cs type">O desafio</span>
         <p>Criar do zero uma marca para o mercado da música, em parceria com o YouTube.</p>
         <span class="cs type">O que fizemos</span>
-        <p>O YOU é um super-herói sensorial que conecta pessoas pela música. O nome tem duplo sentido: é "você" e também o "You" de YouTube.</p>
-        <p>Pensamos tudo: personalidade, missão e valores, identidade visual em azul e laranja, público, canais e parcerias com festivais, além de ações online e offline e as métricas para acompanhar os resultados.</p>
+        <p>O YOU é um super-herói sensorial que conecta pessoas por meio da música. O nome tem duplo sentido: significa “você” em inglês e faz referência ao “You” de YouTube.</p>
+        <p>Pensamos em tudo: personalidade, missão, valores, identidade visual em azul e laranja, público, canais e parcerias com festivais, além de ações on-line e off-line e métricas para acompanhar os resultados.</p>
         <div class="pd-gallery wide">
           <a class="pd-img" href="projetos/you-capa.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="projetos/you-capa.jpg" alt="Capa do projeto YOU, com o super-herói de fones de ouvido"></a>
           <a class="pd-img" href="projetos/you-identidade.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="projetos/you-identidade.jpg" alt="Slide de identidade visual com o círculo cromático azul e laranja"></a>
@@ -554,14 +556,14 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
     <dialog class="pdialog" id="p-rplab" aria-labelledby="t-rplab">
       <div class="pd-inner">
         <button class="pd-close" type="button" aria-label="Fechar">×</button>
-        <span class="seal">Agência experimental</span>
-        <h3 id="t-rplab">RP Lab</h3>
-        <p>O RP Lab é a agência experimental da faculdade, e foi onde eu vi a comunicação acontecer fora da sala de aula.</p>
+        <span class="seal">Agência Experimental</span>
+        <h3 id="t-rplab">RP Lab | Agência Experimental</h3>
+        <p>O RP Lab é a agência experimental da faculdade e foi onde vi a comunicação acontecer fora da sala de aula.</p>
         <div class="exp">
           <div class="exp-text">
             <span class="type">Experiência 1</span>
             <h4>The Town Learning Journey</h4>
-            <p>Pelo RP Lab, fui staff do The Town Learning Journey, da HSM. Foi a chance de ver por dentro como um evento desse tamanho acontece, com muita gente trabalhando junto para tudo dar certo.</p>
+            <p>Pelo RP Lab, integrei a equipe de staff do The Town Learning Journey, da HSM. Foi a chance de ver por dentro como um evento desse tamanho acontece, com muita gente trabalhando em conjunto para que tudo dê certo.</p>
           </div>
           <button class="pile" type="button" aria-label="Passar as fotos do The Town">
             <figure><img loading="lazy" decoding="async" src="projetos/thetown-rodagigante.jpg" alt="Roda-gigante do The Town vista de baixo, contra o céu azul"><figcaption>olhando para cima</figcaption></figure>
@@ -576,7 +578,7 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
           <div class="exp-text">
             <span class="type">Experiência 2</span>
             <h4>Anhembi Awards</h4>
-            <p>Também participei da produção do Anhembi Awards, a premiação que celebra os melhores trabalhos dos cursos de comunicação da universidade. Foi bom estar do outro lado, preparando a noite que celebra o trabalho dos alunos.</p>
+            <p>Também participei da produção do Anhembi Awards, premiação que celebra os melhores trabalhos dos cursos de comunicação da universidade. Foi especial estar do outro lado, preparando uma noite de reconhecimento ao trabalho dos alunos.</p>
           </div>
           <button class="pile" type="button" aria-label="Passar as fotos do Anhembi Awards">
             <figure><img loading="lazy" decoding="async" src="projetos/rplab-equipe.jpg" alt="Equipe reunida no palco do Anhembi Awards"><figcaption>a equipe no palco</figcaption></figure>
@@ -586,7 +588,7 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
             <figure><img loading="lazy" decoding="async" src="projetos/rplab-telao.jpg" alt="Telão do Anhembi Awards no palco do auditório"><figcaption>o palco pronto</figcaption></figure>
           </button>
         </div>
-        <p class="pile-hint type">Clique nas fotos para passar</p>
+        <p class="pile-hint type">Clique nas fotos para navegar pela galeria.</p>
       </div>
     </dialog>
   </section>
@@ -598,9 +600,9 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
     </div>
     <div class="notebook sheet">
       <div class="clip" style="top:-24px;left:90px"></div>
-      <div class="entry"><time>jan 2026 → hoje</time><div><h3>Estágio em Comunicação e Mídias</h3><div class="r">Sindusfarma</div><p>Onde a comunicação virou meu dia a dia. Penso, produzo e acompanho conteúdos para diferentes canais, da ideia ao resultado.</p></div></div>
-      <div class="entry"><time>jun → dez 2025</time><div><h3>Estágio Comercial e de Comunicação</h3><div class="r">GAS Seguros e Finanças</div><p>Onde fiz meus primeiros conteúdos para redes sociais e aprendi a ouvir o cliente de perto.</p></div></div>
-      <div class="entry"><time>fev 2024 → mai 2025</time><div><h3>Aprendiz Comercial</h3><div class="r">Coca-Cola FEMSA</div><p>Onde tomei gosto por dados. Trabalhava com SAP, Power BI e Excel e participava de campanhas de incentivo e eventos internos.</p></div></div>
+      <div class="entry"><time>Jan. de 2026 até o momento</time><div><h3>Estágio em Comunicação e Mídias</h3><div class="r">Sindusfarma</div><p>Foi onde a comunicação virou parte do meu dia a dia. Planejo, produzo e acompanho conteúdos para diferentes canais, da ideia ao resultado.</p></div></div>
+      <div class="entry"><time>Jun. de 2025 a dez. de 2025</time><div><h3>Estágio Comercial e de Comunicação</h3><div class="r">GAS Seguros e Finanças</div><p>Foi onde produzi meus primeiros conteúdos para redes sociais e aprendi a ouvir o cliente de perto.</p></div></div>
+      <div class="entry"><time>Fev. de 2024 a mai. de 2025</time><div><h3>Aprendiz Comercial</h3><div class="r">Coca-Cola FEMSA</div><p>Foi onde tomei gosto por dados. Trabalhava com SAP, Power BI e Excel, além de participar de campanhas de incentivo e eventos internos.</p></div></div>
     </div>
   </section>
 
@@ -610,15 +612,15 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
       <h2 class="script">Ferramentas e cursos</h2>
     </div>
     <div class="lists">
-      <div class="lcard sheet"><h3>Conteúdo e redes</h3><ul><li>Instagram, LinkedIn, TikTok e YouTube <small>redes</small></li><li>CapCut <small>vídeo</small></li><li>Meta Business Suite <small>gestão</small></li><li>Google Analytics <small>métricas</small></li><li>Trello <small>planejamento</small></li></ul></div>
-      <div class="lcard sheet"><h3>Dados e gestão</h3><ul><li>SAP <small>gestão comercial</small></li><li>Power BI <small>relatórios</small></li><li>Excel <small>análise</small></li><li>Google Workspace <small>rotina</small></li></ul></div>
-      <div class="lcard sheet"><h3>Cursos</h3><ul><li>Gestão de Crise <small>FAAP '25</small></li><li>Produção de Conteúdo <small>Mackenzie '25</small></li><li>Estratégia Empresarial <small>Mackenzie '25</small></li><li>Marketing Pessoal <small>Nube '25</small></li><li>Marketing Digital <small>Sebrae '22</small></li></ul></div>
+      <div class="lcard sheet"><h3>Conteúdo e redes</h3><ul><li>Instagram, LinkedIn, TikTok e YouTube <small>Redes sociais</small></li><li>CapCut <small>Edição de vídeos</small></li><li>Meta Business Suite <small>Gestão de redes sociais</small></li><li>Google Analytics <small>Métricas</small></li><li>Trello <small>Planejamento</small></li></ul></div>
+      <div class="lcard sheet"><h3>Dados e gestão</h3><ul><li>SAP <small>Gestão comercial</small></li><li>Power BI <small>Relatórios</small></li><li>Excel <small>Análise de dados</small></li><li>Google Workspace <small>Organização da rotina</small></li></ul></div>
+      <div class="lcard sheet"><h3>Cursos</h3><ul><li>Gestão de Crise <small>FAAP (2025)</small></li><li>Produção de Conteúdo <small>Mackenzie (2025)</small></li><li>Estratégia Empresarial <small>Mackenzie (2025)</small></li><li>Marketing Pessoal <small>Nube (2025)</small></li><li>Marketing Digital <small>Sebrae (2022)</small></li></ul></div>
     </div>
   </section>
 
   <section id="contato">
     <div class="envelope sheet">
-      <div class="env-left"><p class="script">Vamos conversar?</p><p style="margin-top:10px;font-style:italic">Se você tem uma oportunidade, um projeto ou quer saber mais sobre o meu trabalho, entre em contato. Vou adorar ouvir você.</p></div>
+      <div class="env-left"><p class="script">Vamos conversar?</p><p style="margin-top:10px;font-style:italic">Se você tem uma oportunidade, um projeto ou quer saber mais sobre o meu trabalho, entre em contato. Vou adorar conversar com você!</p></div>
       <div class="addr">
         <div><span>E-mail</span><a href="mailto:jliabaena@gmail.com">jliabaena@gmail.com</a></div>
         <div><span>WhatsApp</span><a href="https://wa.me/5511969475605" target="_blank" rel="noopener">(11) 96947-5605</a></div>
@@ -654,9 +656,17 @@ document.querySelectorAll('[data-open]').forEach(function(btn){
   });
 });
 document.querySelectorAll('.pile').forEach(function(p){
+  var link = p.parentElement.querySelector('.pile-link');
+  function sync(){
+    if (!link) return;
+    var h = p.lastElementChild && p.lastElementChild.getAttribute('data-href');
+    if (h) { link.href = h; link.hidden = false; } else { link.hidden = true; }
+  }
+  sync();
   p.addEventListener('click', function(){
     var top = p.lastElementChild;
     if (top && p.children.length > 1) p.insertBefore(top, p.firstElementChild);
+    sync();
   });
 });
 document.querySelectorAll('.pdialog').forEach(function(d){
