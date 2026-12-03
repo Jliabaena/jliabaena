@@ -67,7 +67,7 @@ nav .mono{font-family:var(--script);font-size:2rem;line-height:1}
 .row2{display:grid;grid-template-columns:120px 1fr;border-bottom:1px solid var(--rule)}
 .row2>div{padding:6px 10px 4px 0}
 .row2>div+div{border-left:1px solid var(--rule);padding-left:12px}
-.name{font-family:var(--script);color:var(--wine);font-size:clamp(3.4rem,9vw,6rem);line-height:.95;margin-top:28px;transform:rotate(-3deg);transform-origin:left}
+.name{font-family:var(--script);color:var(--wine);font-size:clamp(3.4rem,9vw,6rem);line-height:.95;margin-top:28px}
 .tagline{font-family:var(--serif);font-style:italic;font-size:1.2rem;margin-top:14px;max-width:46ch}
 .polaroid{background:#FFFEFA;padding:14px 14px 54px;width:min(100%,300px);justify-self:center;transform:rotate(3deg);position:relative;margin:0}
 .polaroid .ph{aspect-ratio:4/5;max-width:100%;background:linear-gradient(160deg,#cfc6ae,#a89f86);display:grid;place-items:center;text-align:center;padding:16px}
@@ -107,13 +107,14 @@ nav .mono{font-family:var(--script);font-size:2rem;line-height:1}
 .pol:nth-child(even)::before{transform:rotate(5deg)}
 
 /* o que eu faço: fichas de índice */
-.index{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.icard{background:var(--card);padding:16px 20px 20px;display:grid;gap:8px;align-content:start;border-top:3px solid var(--wine);
-  background-image:repeating-linear-gradient(transparent 0 27px,#d6dbe8 27px 28px);background-position:0 46px}
+.index{display:block!important;background:var(--card);border-top:3px solid var(--wine);padding:30px 40px 32px!important;transform:rotate(-.4deg)}
+.faco-text{font-size:1.15rem;line-height:1.75}
+@media (max-width:540px){.index{padding:22px 18px 24px!important}.faco-text{font-size:1.02rem;line-height:1.7}}
+.icard{padding:2px 16px;display:grid;gap:8px;align-content:start;border-left:1px dashed var(--rule)}
+.icard:first-child{border-left:0}
 .icard .n{font-family:var(--type);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--wine)}
-.icard h3{font-family:var(--serif);font-size:1.45rem;line-height:1}
-.icard p{font-size:.98rem;line-height:28px}
-.icard:nth-child(3n+2){transform:rotate(1deg)} .icard:nth-child(3n){transform:rotate(-.7deg)}
+.icard h3{font-family:var(--serif);font-size:1.2rem;line-height:1.15;min-height:2.3em;display:flex;align-items:flex-end}
+.icard p{font-size:.92rem;line-height:1.55;color:var(--ink)}
 .team{margin-top:22px;background:var(--paper-2);padding:16px 20px;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;transform:rotate(-.4deg)}
 .team .hand{font-size:1.45rem}
 
@@ -217,6 +218,7 @@ nav .mono{font-family:var(--script);font-size:2rem;line-height:1}
 .entry h3{font-family:var(--serif);font-size:1.3rem;line-height:34px}
 .entry .r{font-style:italic;color:var(--wine);line-height:34px}
 .entry p{line-height:34px;max-width:66ch}
+.nb-intro{font-style:italic;color:var(--wine);line-height:34px;max-width:72ch;padding-block:0 34px}
 
 .lists{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .lcard{background:var(--paper);padding:20px 22px}
@@ -259,7 +261,8 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
   .story .pol{max-width:300px;justify-self:center}
   #sobre .traits{grid-template-columns:repeat(2,1fr)}
   .folders,#amostras .folders{grid-template-columns:1fr;gap:46px}
-  .index{grid-template-columns:repeat(2,1fr)}
+  .index{grid-template-columns:repeat(3,1fr);row-gap:26px}
+  .icard:nth-child(4){border-left:0}
   .clips,.lists{grid-template-columns:1fr}
   .pfolders{grid-template-columns:repeat(2,1fr);gap:46px 22px}
   .pd-gallery,.pd-gallery.doc{grid-template-columns:1fr 1fr}
@@ -270,10 +273,13 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
 @media (max-width:540px){
   body{font-size:17px}
   .hero{padding:26px 18px 34px}
-  .index{grid-template-columns:1fr}
+  .index{grid-template-columns:1fr;row-gap:0;padding:14px 6px 16px}
+  .icard{border-left:0;padding:14px 12px}
+  .icard+.icard{border-top:1px dashed var(--rule)}
+  .icard h3{min-height:0}
   #sobre .traits{grid-template-columns:1fr}
   .letter{padding:24px 16px 24px 40px;background-image:linear-gradient(90deg,transparent 26px,#E3A3AE 26px 28px,transparent 28px),repeating-linear-gradient(transparent 0 33px,#cfd6e6 33px 34px)}
-  .notebook{padding:24px 16px 24px 40px;background-image:linear-gradient(90deg,transparent 26px,#E3A3AE 26px 28px,transparent 28px),repeating-linear-gradient(transparent 0 33px,#cfd6e6 33px 34px)}
+  .notebook{padding:44px 16px 24px 40px;background-image:linear-gradient(90deg,transparent 26px,#E3A3AE 26px 28px,transparent 28px),repeating-linear-gradient(transparent 0 33px,#cfd6e6 33px 34px)}
   .entry{grid-template-columns:1fr;gap:0}
   .pfolders{grid-template-columns:1fr}
   .pd-inner{padding:28px 18px 22px}
@@ -307,6 +313,7 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
   .entry+.entry{border-top:1px dashed var(--rule)}
   .entry time,.entry h3,.entry .r{line-height:1.35}
   .entry p{line-height:1.65;margin-top:6px}
+  .nb-intro{line-height:1.65;padding-bottom:14px;border-bottom:1px dashed var(--rule)}
   .pfolder{min-height:150px}
   .addr{font-size:.88rem}
   .addr div{flex-direction:column;gap:2px}
@@ -316,8 +323,8 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
   .polaroid:hover{transform:rotate(0deg) scale(1.02)}
   .story .pol{transition:transform .3s ease}
   .story .pol:hover{transform:rotate(0deg) scale(1.02)}
-  .folder,.cut,.icard,.trait{transition:transform .25s ease}
-  .folder:hover,.cut:hover,.icard:hover,.trait:hover{transform:translateY(-4px) rotate(0)}
+  .folder,.cut,.trait{transition:transform .25s ease}
+  .folder:hover,.cut:hover,.trait:hover{transform:translateY(-4px) rotate(0)}
 }
 </style>
 </head>
@@ -370,7 +377,7 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
 
   <section id="sobre">
     <div class="sec-head">
-      <span class="type">Folha 01 · Quem sou eu</span>
+      <span class="type">Quem sou eu</span>
       <h2 class="script">Antes do currículo</h2>
       <p>Um pouco de quem eu sou e de como cheguei até aqui.</p>
     </div>
@@ -390,23 +397,18 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
 
   <section id="faco">
     <div class="sec-head">
-      <span class="type">Folha 02 · Como eu contribuo</span>
+      <span class="type">Como eu contribuo</span>
       <h2 class="script">O que eu faço</h2>
       <p>Um pouco do meu dia a dia.</p>
     </div>
-    <div class="index">
-      <div class="icard sheet"><span class="n">Nº 01</span><h3>Planejamento</h3><p>Antes de qualquer post, penso no que vale a pena dizer, para quem e em que momento.</p></div>
-      <div class="icard sheet"><span class="n">Nº 02</span><h3>Roteiro</h3><p>Escrevo pensando no jeito de cada rede, porque o que funciona em uma nem sempre funciona na outra.</p></div>
-      <div class="icard sheet"><span class="n">Nº 03</span><h3>Produção</h3><p>Faço a captação e a edição e gosto de acompanhar a ideia até ela sair do papel.</p></div>
-      <div class="icard sheet"><span class="n">Nº 04</span><h3>Cobertura de eventos</h3><p>Em eventos, fico de olho em tudo para contar nas redes enquanto acontece.</p></div>
-      <div class="icard sheet"><span class="n">Nº 05</span><h3>Legendas e postagem</h3><p>Escrevo pensando em quem vai ler, no tom certo para cada canal.</p></div>
-      <div class="icard sheet"><span class="n">Nº 06</span><h3>Dados</h3><p>Depois que vai ao ar, olho os números para entender o que funcionou e levar isso para o próximo.</p></div>
+    <div class="index sheet">
+      <p class="faco-text">Antes de qualquer post, penso no que vale a pena dizer, para quem e em que momento. Escrevo roteiros e legendas pensando no jeito de cada rede, faço a captação e a edição dos vídeos e, em eventos, conto nas redes tudo enquanto acontece. Depois que vai ao ar, olho os números para entender o que funcionou e levar isso para o próximo.</p>
     </div>
   </section>
 
   <section id="amostras">
     <div class="sec-head">
-      <span class="type">Folha 03 · Amostras</span>
+      <span class="type">Amostras</span>
       <h2 class="script">Na prática</h2>
       <p>Peças em que trabalhei durante o estágio em Comunicação e Mídias no Sindusfarma.</p>
     </div>
@@ -426,7 +428,6 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
           <figure><img loading="lazy" decoding="async" src="projetos/vb-criancas.jpg" alt="Capa de vídeo: Dia das Crianças com Sindusfarma"></figure>
         </button>
         <p class="pile-hint type" style="text-align:center">Clique para passar os vídeos</p>
-        <div class="part"><span class="k">Minha parte</span><span>Trago a ideia e as referências, escrevo o roteiro, faço a captação, a edição e a legenda.</span></div>
       </article>
       <article class="folder">
         <span class="tab">Cobertura</span>
@@ -439,7 +440,6 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
           <figure><img loading="lazy" decoding="async" src="projetos/cobertura-1.jpg" alt="Story de abertura do evento, com o café de boas-vindas"></figure>
         </button>
         <p class="pile-hint type" style="text-align:center">Clique para passar os stories</p>
-        <div class="part"><span class="k">Minha parte</span><span>Fiz a cobertura em tempo real: captei e publiquei os stories ao longo do dia.</span></div>
       </article>
       <article class="folder pink">
         <span class="tab">Posts</span>
@@ -454,14 +454,13 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
           <figure><img loading="lazy" decoding="async" src="projetos/cmed-1.jpg" alt="Capa de carrossel com o público acompanhando uma apresentação"></figure>
         </button>
         <p class="pile-hint type" style="text-align:center">Clique para passar os posts</p>
-        <div class="part"><span class="k">Minha parte</span><span>Penso a ideia e as referências, faço o briefing e acompanho até a aprovação.</span></div>
       </article>
     </div>
   </section>
 
   <section id="projetos">
     <div class="sec-head">
-      <span class="type">Folha 04 · Universidade Anhembi Morumbi</span>
+      <span class="type">Universidade Anhembi Morumbi</span>
       <h2 class="script">Projetos acadêmicos</h2>
       <p>Alguns trabalhos da faculdade que me deixam orgulhosa. Clique numa pasta para abrir.</p>
     </div>
@@ -594,9 +593,8 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
 
   <section id="trajetoria">
     <div class="sec-head">
-      <span class="type">Folha 05 · Onde aprendi</span>
+      <span class="type">Onde aprendi</span>
       <h2 class="script">Trajetória</h2>
-      <p>Meu primeiro trabalho foi no comercial, no meio de planilhas e indicadores. Depois vim para comunicação e descobri que dava para juntar as duas coisas: criar e entender o que aquilo provoca nas pessoas.</p>
     </div>
     <div class="notebook sheet">
       <div class="clip" style="top:-24px;left:90px"></div>
@@ -608,7 +606,7 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
 
   <section id="ferramentas">
     <div class="sec-head">
-      <span class="type">Folha 06 · Inventário</span>
+      <span class="type">Inventário</span>
       <h2 class="script">Ferramentas e cursos</h2>
     </div>
     <div class="lists">
