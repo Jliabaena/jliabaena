@@ -191,7 +191,9 @@ nav .mono{font-family:var(--script);font-size:2rem;line-height:1}
 .pile.post img{aspect-ratio:4/5}
 .pile.vid img{aspect-ratio:388/440}
 #amostras .folders{grid-template-columns:repeat(3,1fr);row-gap:56px}
-#amostras .folder{justify-items:center;text-align:center;grid-template-rows:auto 390px auto 1fr;align-content:stretch}
+#amostras .folder{justify-items:center;text-align:center;grid-template-rows:auto auto 390px auto 1fr;align-content:stretch}
+#amostras .folder .role{font-family:var(--type);font-size:.74rem;line-height:1.55;letter-spacing:.03em;color:var(--pencil);max-width:32ch;min-height:4.65em;margin-top:-4px}
+@media (max-width:880px){#amostras .folder .role{min-height:0}}
 #amostras .folder h3{min-height:2.4em;display:flex;align-items:center;justify-content:center}
 #amostras .folder .pile{align-self:center;margin-top:0}
 #amostras .folder .pile-hint{margin:0}
@@ -218,6 +220,24 @@ nav .mono{font-family:var(--script);font-size:2rem;line-height:1}
 .pd-gallery.doc .pd-img{aspect-ratio:707/1000;padding:6px;background:#fff;border:0;transition:transform .2s ease}
 .pd-gallery.doc .pd-img img{object-fit:cover;object-position:top}
 .pd-gallery.doc .pd-img:hover{transform:scale(1.04)}
+.pd-img{cursor:zoom-in}
+/* visualizador de imagens */
+.lb{border:0;padding:0;margin:0;background:transparent;width:100vw;height:100vh;max-width:100vw;max-height:100vh;overflow:hidden}
+.lb[open]{display:grid;grid-template-columns:64px minmax(0,1fr) 64px;align-items:center;justify-items:center}
+.lb::backdrop{background:rgba(24,27,14,.94)}
+.lb-fig{margin:0;display:grid;gap:10px;justify-items:center;max-width:100%}
+.lb-fig img{display:block;max-width:100%;max-height:84vh;width:auto;height:auto;object-fit:contain;background:#fff;padding:8px;box-shadow:0 18px 40px -12px rgba(0,0,0,.7)}
+.lb-count{color:var(--paper);font-size:.72rem}
+.lb-btn{all:unset;box-sizing:border-box;cursor:pointer;width:46px;height:46px;border-radius:50%;background:var(--paper);color:var(--wine);display:grid;place-items:center;font-family:var(--serif);font-size:2rem;line-height:1;box-shadow:0 6px 16px -6px rgba(0,0,0,.6);transition:transform .15s ease}
+.lb-btn:hover{transform:scale(1.08)}
+.lb-btn:focus-visible{outline:2px dashed var(--paper);outline-offset:3px}
+.lb-btn[hidden]{visibility:hidden;display:grid}
+.lb-close{position:fixed;top:16px;right:16px;font-size:1.8rem}
+@media (max-width:540px){
+  .lb[open]{grid-template-columns:40px minmax(0,1fr) 40px}
+  .lb-btn{width:36px;height:36px;font-size:1.6rem}
+  .lb-fig img{max-height:76vh;padding:5px}
+}
 
 /* trajetória */
 .notebook{background:var(--card);padding:30px 28px 30px 64px;
@@ -426,6 +446,7 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
       <article class="folder pink">
         <span class="tab">Vídeos</span>
         <h3>Vídeos para as redes</h3>
+        <p class="role">Ideia, roteiro, captação, edição e legenda.</p>
         <button class="pile post vid" type="button" aria-label="Passar os vídeos">
           <figure data-href="https://www.instagram.com/reel/DcjvXGfAzhz/"><img loading="lazy" decoding="async" src="projetos/vb-idade.jpg" alt="Capa de vídeo: Não existe idade para deixar o cigarro"></figure>
           <figure data-href="https://www.instagram.com/reel/DcmLKIagkzf/"><img loading="lazy" decoding="async" src="projetos/vb-vape.jpg" alt="Capa de vídeo: Vape é realmente mais seguro que o cigarro?"></figure>
@@ -441,6 +462,7 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
       <article class="folder">
         <span class="tab">Cobertura</span>
         <h3>Um evento coberto em tempo real</h3>
+        <p class="role">Captação e publicação dos stories ao longo do evento.</p>
         <button class="pile story" type="button" aria-label="Passar os stories da cobertura">
           <figure><img loading="lazy" decoding="async" src="projetos/cobertura-5.jpg" alt="Story com a foto oficial do público do evento"></figure>
           <figure><img loading="lazy" decoding="async" src="projetos/cobertura-4.jpg" alt="Story do painel de debate no palco"></figure>
@@ -453,6 +475,7 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
       <article class="folder pink">
         <span class="tab">Posts</span>
         <h3>Posts estáticos</h3>
+        <p class="role">Ideia, referências, textos e briefing. Arte desenvolvida pela agência.</p>
         <button class="pile post" type="button" aria-label="Passar os posts">
           <figure data-href="https://www.instagram.com/p/Dd9hJUOFlK2/"><img loading="lazy" decoding="async" src="projetos/post-colesterol.jpg" alt="Capa de carrossel: Colesterol bom ou ruim?"></figure>
           <figure data-href="https://www.instagram.com/p/Dfkm8grmRHP/"><img loading="lazy" decoding="async" src="projetos/post-jogos-cotia.jpg" alt="Capa de carrossel com os resultados dos Jogos Sindusfarma, parte 1"></figure>
@@ -637,6 +660,12 @@ footer{color:var(--paper);font-family:var(--type);font-size:.72rem;letter-spacin
 
   <footer>Júlia Baena · Relações Públicas</footer>
 </div>
+<dialog class="lb" id="lb" aria-label="Imagem ampliada">
+  <button class="lb-btn lb-close" type="button" aria-label="Fechar">×</button>
+  <button class="lb-btn lb-prev" type="button" aria-label="Imagem anterior">‹</button>
+  <figure class="lb-fig"><img id="lb-img" alt=""><figcaption class="lb-count type" id="lb-count"></figcaption></figure>
+  <button class="lb-btn lb-next" type="button" aria-label="Próxima imagem">›</button>
+</dialog>
 <script>
 // Sempre abrir no topo, mesmo se o link vier com #secao
 try { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch (e) {}
@@ -675,6 +704,41 @@ document.querySelectorAll('.pile').forEach(function(p){
     sync();
   });
 });
+// Visualizador: amplia as imagens dos projetos no próprio site, com setas
+(function(){
+  var lb = document.getElementById('lb'); if (!lb || !lb.showModal) return;
+  var img = document.getElementById('lb-img'), count = document.getElementById('lb-count');
+  var prev = lb.querySelector('.lb-prev'), next = lb.querySelector('.lb-next');
+  var list = [], idx = 0, x0 = null;
+  function show(){
+    var a = list[idx], t = a.querySelector('img');
+    img.src = a.getAttribute('href'); img.alt = t ? t.alt : '';
+    count.textContent = (idx + 1) + ' / ' + list.length;
+    prev.hidden = next.hidden = list.length < 2;
+  }
+  function go(n){ idx = (idx + n + list.length) % list.length; show(); }
+  document.querySelectorAll('.pd-gallery').forEach(function(g){
+    var links = Array.prototype.slice.call(g.querySelectorAll('a.pd-img'));
+    links.forEach(function(a, i){
+      a.addEventListener('click', function(e){ e.preventDefault(); list = links; idx = i; show(); lb.showModal(); });
+    });
+  });
+  prev.addEventListener('click', function(){ go(-1); });
+  next.addEventListener('click', function(){ go(1); });
+  lb.querySelector('.lb-close').addEventListener('click', function(){ lb.close(); });
+  lb.addEventListener('click', function(e){ if (e.target === lb) lb.close(); });
+  lb.addEventListener('cancel', function(e){ e.preventDefault(); lb.close(); });
+  lb.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); lb.close(); return; }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
+    if (e.key === 'ArrowRight') { e.preventDefault(); go(1); }
+  });
+  lb.addEventListener('touchstart', function(e){ x0 = e.touches[0].clientX; }, {passive:true});
+  lb.addEventListener('touchend', function(e){
+    if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; x0 = null;
+    if (Math.abs(dx) > 40 && list.length > 1) go(dx < 0 ? 1 : -1);
+  });
+})();
 document.querySelectorAll('.pdialog').forEach(function(d){
   d.querySelector('.pd-close').addEventListener('click', function(){ d.close ? d.close() : d.removeAttribute('open'); });
   d.addEventListener('click', function(e){ if (e.target === d) d.close(); });
